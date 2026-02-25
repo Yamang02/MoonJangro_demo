@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Charms Ring - Darling Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header header-dark" style="position: relative; background: var(--color-white);">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Darling.</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link active">Shop</a>
+        <a href="index.html#collections" class="nav-link">Collections</a>
+        <a href="#" class="nav-link">About</a>
+        <a href="#" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-icons">
+        <a href="#" class="header-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </a>
+        <a href="#" class="header-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Product Detail Section -->
+  <section class="product-detail">
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+      <a href="products.html">Shop</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+      <span>Luxury Charms</span>
+    </div>
+
+    <div class="product-detail-grid">
+      <!-- Product Gallery -->
+      <div class="product-gallery">
+        <div class="product-thumbnails">
+          <div class="product-thumbnail active" onclick="changeMainImage(this, 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600')">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=100" alt="Thumbnail 1">
+          </div>
+          <div class="product-thumbnail" onclick="changeMainImage(this, 'https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600')">
+            <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=100" alt="Thumbnail 2">
+          </div>
+          <div class="product-thumbnail" onclick="changeMainImage(this, 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600')">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=100" alt="Thumbnail 3">
+          </div>
+        </div>
+        <div class="product-main-image">
+          <img id="main-product-image" src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600" alt="Luxury Charms Ring">
+        </div>
+      </div>
+
+      <!-- Product Info -->
+      <div class="product-detail-info">
+        <h1 class="product-detail-name">Luxury Charms Ring</h1>
+        <p class="product-code">Code: 78205</p>
+        <p class="product-detail-price">$620.73</p>
+
+        <div class="product-options">
+          <!-- Color Options -->
+          <p class="option-label">Color - Rose Gold</p>
+          <div class="color-options">
+            <div class="color-option rose-gold active" onclick="selectColor(this)"></div>
+            <div class="color-option silver" onclick="selectColor(this)"></div>
+          </div>
+
+          <!-- Size Options -->
+          <p class="option-label">Size - 48</p>
+          <div class="size-options">
+            <div class="size-option active" onclick="selectSize(this)">48</div>
+            <div class="size-option" onclick="selectSize(this)">50</div>
+            <div class="size-option" onclick="selectSize(this)">52</div>
+            <div class="size-option" onclick="selectSize(this)">54</div>
+            <div class="size-option" onclick="selectSize(this)">56</div>
+            <div class="size-option" onclick="selectSize(this)">58</div>
+            <div class="size-option" onclick="selectSize(this)">60</div>
+            <div class="size-option" onclick="selectSize(this)">62</div>
+            <div class="size-option" onclick="selectSize(this)">64</div>
+            <div class="size-option" onclick="selectSize(this)">66</div>
+            <div class="size-option" onclick="selectSize(this)">68</div>
+            <div class="size-option" onclick="selectSize(this)">70</div>
+          </div>
+          <a href="#" class="size-guide">What is my size?</a>
+        </div>
+
+        <!-- Quantity -->
+        <p class="option-label">Quantity</p>
+        <div class="quantity-selector">
+          <button class="quantity-btn" onclick="changeQuantity(-1)">-</button>
+          <input type="number" class="quantity-input" id="quantity" value="1" min="1">
+          <button class="quantity-btn" onclick="changeQuantity(1)">+</button>
+        </div>
+
+        <!-- Actions -->
+        <div class="product-actions">
+          <button class="wishlist-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+          </button>
+          <button class="btn btn-outline" style="flex: 1;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            Add to bag
+          </button>
+          <button class="btn btn-primary" style="flex: 1;">Buy now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Products -->
+  <section class="products-section">
+    <h2 class="section-title">You may also like</h2>
+    <div class="products-grid" id="related-products" style="grid-template-columns: repeat(4, 1fr);">
+      <!-- Related products will be loaded by JavaScript -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Darling.</div>
+        <p class="footer-text">Discover exquisite jewelry that captures the essence of elegance. Each piece tells a unique story of craftsmanship and beauty.</p>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-title">Shop</h4>
+        <div class="footer-links">
+          <a href="products.html" class="footer-link">All Products</a>
+          <a href="#" class="footer-link">Rings</a>
+          <a href="#" class="footer-link">Necklaces</a>
+          <a href="#" class="footer-link">Earrings</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-title">Company</h4>
+        <div class="footer-links">
+          <a href="#" class="footer-link">About Us</a>
+          <a href="#" class="footer-link">Contact</a>
+          <a href="#" class="footer-link">Careers</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-title">Support</h4>
+        <div class="footer-links">
+          <a href="#" class="footer-link">FAQ</a>
+          <a href="#" class="footer-link">Shipping</a>
+          <a href="#" class="footer-link">Returns</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Darling. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Change main product image
+    function changeMainImage(thumbnail, imageSrc) {
+      document.getElementById('main-product-image').src = imageSrc;
+      document.querySelectorAll('.product-thumbnail').forEach(t => t.classList.remove('active'));
+      thumbnail.classList.add('active');
+    }
+
+    // Select color
+    function selectColor(element) {
+      document.querySelectorAll('.color-option').forEach(c => c.classList.remove('active'));
+      element.classList.add('active');
+    }
+
+    // Select size
+    function selectSize(element) {
+      document.querySelectorAll('.size-option').forEach(s => s.classList.remove('active'));
+      element.classList.add('active');
+    }
+
+    // Change quantity
+    function changeQuantity(delta) {
+      const input = document.getElementById('quantity');
+      let value = parseInt(input.value) + delta;
+      if (value < 1) value = 1;
+      input.value = value;
+    }
+
+    // Load related products
+    document.addEventListener('DOMContentLoaded', function() {
+      renderProducts('related-products', 4);
+    });
+  </script>
+</body>
+</html>
